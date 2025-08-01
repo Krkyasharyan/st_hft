@@ -1,0 +1,14 @@
+src/build
+# src/vwap*.txt
+.vscode
+public*
+res*
+src/vwap*
+ans*
+validator.py
+ci_res.txt
+solution
+bigPublic*
+src/*.res
+src/profiler.*
+f.txt
